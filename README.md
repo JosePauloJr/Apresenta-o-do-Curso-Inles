@@ -40,5 +40,4 @@ The site includes the following pages:
 ---
 
 ## 🚀 How to View Locally
-   ```bash
-   git clone https://github.com/YOURERNAME/english-native.git
+ - https://josepaulojr.github.io/Apresenta-o-do-Curso-Inles/
