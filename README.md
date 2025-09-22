@@ -1,3 +1,5 @@
+# este é uma pagina ficticia para a apresentação de Um curso
+
 # English Native - English Course Website
 
 Welcome to the **English Native** website! This project is a **simple, modern, and responsive website** created to showcase an English course, its features, testimonials, and contact information. It was designed as part of a course presentation.
